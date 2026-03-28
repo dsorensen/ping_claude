@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "Ping Claude Pro",
+  "version": "1.0.0",
+  "description": "Automatically sends low-cost keepalive prompts to Claude at randomized intervals.",
+  "permissions": ["alarms", "storage", "tabs"],
+  "host_permissions": ["https://claude.ai/*"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://claude.ai/*"],
+      "js": ["prompts.js", "content.js"],
+      "run_at": "document_idle"
+    }
+  ],
+  "action": {
+    "default_popup": "popup.html"
+  }
+}

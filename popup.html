@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ping Claude Pro</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <main class="popup">
+      <header class="row">
+        <h1>Ping Claude Pro</h1>
+        <label class="switch">
+          <input id="enabled-toggle" type="checkbox" />
+          <span class="slider"></span>
+        </label>
+      </header>
+
+      <section class="status">
+        <p id="status-line">Status: Loading...</p>
+        <p id="last-ping-line">Last ping: --</p>
+        <p id="next-ping-line">Next ping: --</p>
+        <p id="last-result-line">Last result: --</p>
+      </section>
+
+      <footer>
+        <button id="ping-now-button" type="button">Ping Now</button>
+      </footer>
+    </main>
+    <script src="popup.js"></script>
+  </body>
+</html>
